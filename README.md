@@ -1,2 +1,4 @@
 # exze
-about me
+Sup gng 
+its my  profile
+
